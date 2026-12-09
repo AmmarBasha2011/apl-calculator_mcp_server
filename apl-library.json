@@ -1,20 +1,20 @@
 {
-  "name": "calculator_mcp_server",
-  "package": "calculator-mcp-server",
-  "version": "1.0.0",
-  "title": "مكتبة calculator_mcp_server — مكتبة main للغة APL للغة APL",
-  "description": "مكتبة main للغة APL. كلمات عربية للغة APL تلف حزمة main.",
-  "entry": "calculator_mcp_server_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "calculator-mcp-server"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "calculator_mcp_server"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-calculator_mcp_server"
+ "name": "calculator_mcp_server",
+ "package": "calculator-mcp-server",
+ "version": "1.0.0",
+ "title": "مكتبة calculator_mcp_server للغة APL",
+ "description": "مكتبة main للغة APL. كلمات عربية للغة APL تلف حزمة main.",
+ "entry": "calculator_mcp_server_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "calculator-mcp-server"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "calculator_mcp_server"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-calculator_mcp_server"
 }
