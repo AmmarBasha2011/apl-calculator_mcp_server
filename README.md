@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة calculator_mcp_server للغة APL
 
 مكتبة main للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `main`.
